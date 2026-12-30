@@ -4,7 +4,7 @@ A Streamlit app that finds the "vibe" of a sound and recommends similar songs. S
 (or pick a preset) and a K-Means model assigns your settings to one of three vibes, then the closest songs
 from about 90,000 Spotify tracks are recommended.
 
-**Live app:** _(add your Streamlit link here after deploying)_
+**Live app:** _https://spotify-vibe-finder.streamlit.app/_
 
 ## What it does
 - **Presets and sliders** for danceability, energy, valence, tempo and acousticness. The page updates as you move them.
