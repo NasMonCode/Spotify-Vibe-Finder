@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+app_backup.py
+app_with_search.py
+app_v2_before_fixes.py
+Untitled.ipynb
+Spotify_backup_before_format.ipynb
+Spotify_backup_before_note_fixes.ipynb
+app_v3_before_map_fix.py
+app_v4_before_portfolio_fixes.py
+
+# Not part of the public project
+Claude outputs/
+/config.toml

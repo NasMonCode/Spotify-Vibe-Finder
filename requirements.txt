@@ -1,0 +1,8 @@
+streamlit>=1.50
+# The saved model/scaler were trained with scikit-learn 1.4.2; use the same version.
+# 1.4.2 needs NumPy 1.x and Python 3.9-3.12 (choose Python 3.12 when deploying).
+scikit-learn==1.4.2
+numpy<2
+pandas>=2.0,<2.3
+plotly>=5.18
+joblib
